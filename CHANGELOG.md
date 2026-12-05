@@ -5,6 +5,16 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.2.7] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.2.6, each with green checks:
+
+- security(deps): Lockfile auf kompatiblen Stand heben (Dependabot-Warnungen, cargo audit) (#108)
+
+---
+
 ## [1.2.6] - 2026-10-12
 
 ### Changed

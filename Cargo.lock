@@ -459,7 +459,7 @@ dependencies = [
 
 [[package]]
 name = "br-cli"
-version = "1.2.6"
+version = "1.2.7"
 dependencies = [
  "anyhow",
  "br-core",
@@ -473,7 +473,7 @@ dependencies = [
 
 [[package]]
 name = "br-core"
-version = "1.2.6"
+version = "1.2.7"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -530,7 +530,7 @@ dependencies = [
 
 [[package]]
 name = "bugradar-app"
-version = "1.2.6"
+version = "1.2.7"
 dependencies = [
  "anyhow",
  "br-core",
