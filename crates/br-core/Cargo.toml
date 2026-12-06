@@ -20,7 +20,7 @@ anyhow      = { workspace = true }
 tracing     = { workspace = true }
 
 notify                = "8"
-notify-debouncer-full = "0.7"
+notify-debouncer-full = "0.8"
 bollard               = "0.22"
 sysinfo               = "0.39"
 sqlx = { workspace = true }
