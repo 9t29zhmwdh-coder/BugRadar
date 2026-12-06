@@ -19,7 +19,7 @@ thiserror   = { workspace = true }
 anyhow      = { workspace = true }
 tracing     = { workspace = true }
 
-notify                = "8"
+notify                = "9"
 notify-debouncer-full = "0.7"
 bollard               = "0.22"
 sysinfo               = "0.39"
