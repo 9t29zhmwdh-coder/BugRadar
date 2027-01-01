@@ -22,7 +22,7 @@ tracing     = { workspace = true }
 notify                = "9"
 notify-debouncer-full = "0.8"
 bollard               = "0.22"
-sysinfo               = "0.39"
+sysinfo               = "0.40"
 sqlx = { workspace = true }
 serde_yaml  = "0.9"
 toml        = "1.1"
